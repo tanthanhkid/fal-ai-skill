@@ -1,0 +1,12 @@
+config.json
+.env
+.DS_Store
+__pycache__/
+out/
+bang-gia/
+data/tho.json
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4

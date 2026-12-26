@@ -1,0 +1,1512 @@
+{
+ "anh": {
+  "GPT Image 2.6 Sunburst (max)": {
+   "t2i": {
+    "id": "openai/gpt-image-2.6/sunburst/text-to-image",
+    "gia": 0.211,
+    "van_tay": "e5deccb6",
+    "chat_luong": {
+     "low": 0.053,
+     "medium": 0.053,
+     "high": 0.053,
+     "xhigh": 0.094,
+     "max": 0.211
+    },
+    "them": "quality=max"
+   },
+   "edit": {
+    "id": "openai/gpt-image-2.6/sunburst/edit",
+    "gia": 0.22,
+    "van_tay": "e5deccb6",
+    "chat_luong": {
+     "low": 0.062,
+     "medium": 0.062,
+     "high": 0.062,
+     "xhigh": 0.103,
+     "max": 0.22
+    },
+    "them": "quality=max"
+   }
+  },
+  "GPT Image 2.6 Flare (max)": {
+   "t2i": {
+    "id": "openai/gpt-image-2.6/flare/text-to-image",
+    "gia": 0.211,
+    "van_tay": "e5deccb6",
+    "chat_luong": {
+     "low": 0.053,
+     "medium": 0.053,
+     "high": 0.053,
+     "xhigh": 0.094,
+     "max": 0.211
+    },
+    "them": "quality=max"
+   },
+   "edit": {
+    "id": "openai/gpt-image-2.6/flare/edit",
+    "gia": 0.22,
+    "van_tay": "e5deccb6",
+    "chat_luong": {
+     "low": 0.062,
+     "medium": 0.062,
+     "high": 0.062,
+     "xhigh": 0.103,
+     "max": 0.22
+    },
+    "them": "quality=max"
+   }
+  },
+  "GPT Image 2.5 Sunburst (max)": {
+   "t2i": {
+    "id": "openai/gpt-image-2.5/sunburst/text-to-image",
+    "gia": 0.211,
+    "van_tay": "e5deccb6",
+    "chat_luong": {
+     "low": 0.053,
+     "medium": 0.053,
+     "high": 0.053,
+     "xhigh": 0.094,
+     "max": 0.211
+    },
+    "them": "quality=max"
+   },
+   "edit": {
+    "id": "openai/gpt-image-2.5/sunburst/edit",
+    "gia": 0.22,
+    "van_tay": "0c354709",
+    "chat_luong": {
+     "low": 0.062,
+     "medium": 0.062,
+     "high": 0.062,
+     "xhigh": 0.103,
+     "max": 0.22
+    },
+    "them": "quality=max"
+   }
+  },
+  "GPT Image 2.5 Flare (max)": {
+   "t2i": {
+    "id": "openai/gpt-image-2.5/flare/text-to-image",
+    "gia": 0.211,
+    "van_tay": "e5deccb6",
+    "chat_luong": {
+     "low": 0.053,
+     "medium": 0.053,
+     "high": 0.053,
+     "xhigh": 0.094,
+     "max": 0.211
+    },
+    "them": "quality=max"
+   },
+   "edit": {
+    "id": "openai/gpt-image-2.5/flare/edit",
+    "gia": 0.22,
+    "van_tay": "0c354709",
+    "chat_luong": {
+     "low": 0.062,
+     "medium": 0.062,
+     "high": 0.062,
+     "xhigh": 0.103,
+     "max": 0.22
+    },
+    "them": "quality=max"
+   }
+  },
+  "GPT Image 2 (high)": {
+   "t2i": {
+    "id": "openai/gpt-image-2",
+    "gia": 0.211,
+    "van_tay": "e5deccb6"
+   },
+   "edit": {
+    "id": "openai/gpt-image-2/edit",
+    "gia": 0.22,
+    "van_tay": "0c354709"
+   }
+  },
+  "Nano Banana 3": {
+   "t2i": {
+    "id": "google/nano-banana-3",
+    "gia": 0.04,
+    "van_tay": "eabb5d88"
+   },
+   "edit": {
+    "id": "google/nano-banana-3/edit",
+    "gia": 0.042,
+    "van_tay": "55d572ff",
+    "phi_anh": 0.003
+   }
+  },
+  "Nano Banana 2.1": {
+   "t2i": {
+    "id": "google/nano-banana-2.1",
+    "gia": 0.04,
+    "van_tay": "22b42214"
+   },
+   "edit": {
+    "id": "google/nano-banana-2.1/edit",
+    "gia": 0.042,
+    "van_tay": "e3468bae",
+    "phi_anh": 0.003
+   }
+  },
+  "Nano Banana 2 (Gemini 3.1 Flash Image)": {
+   "t2i": {
+    "id": "fal-ai/nano-banana-2",
+    "gia": 0.08,
+    "van_tay": "16e757aa",
+    "bac": {
+     "0.5k": 0.06,
+     "1k": 0.08,
+     "2k": 0.12,
+     "4k": 0.16
+    }
+   },
+   "edit": {
+    "id": "fal-ai/nano-banana-2/edit",
+    "gia": 0.08,
+    "van_tay": "16e757aa",
+    "bac": {
+     "0.5k": 0.06,
+     "1k": 0.08,
+     "2k": 0.12,
+     "4k": 0.16
+    },
+    "phi_anh": 0
+   }
+  },
+  "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)": {
+   "t2i": {
+    "id": "google/nano-banana-lite",
+    "gia": 0.042,
+    "van_tay": "d677e99e"
+   },
+   "edit": {
+    "id": "google/nano-banana-lite/edit",
+    "gia": 0.042,
+    "van_tay": "d677e99e"
+   }
+  },
+  "Nano Banana Pro (Gemini 3 Pro Image)": {
+   "t2i": {
+    "id": "fal-ai/nano-banana-pro",
+    "gia": 0.15,
+    "van_tay": "06e23798",
+    "bac": {
+     "1k": 0.15,
+     "2k": 0.15,
+     "4k": 0.3
+    }
+   },
+   "edit": {
+    "id": "fal-ai/nano-banana-pro/edit",
+    "gia": 0.15,
+    "van_tay": "06e23798",
+    "bac": {
+     "1k": 0.15,
+     "2k": 0.15,
+     "4k": 0.3
+    },
+    "phi_anh": 0
+   }
+  },
+  "Nano Banana (Gemini 2.5 Flash Image)": {
+   "t2i": {
+    "id": "fal-ai/nano-banana",
+    "gia": 0.0398,
+    "van_tay": "80e13862"
+   },
+   "edit": {
+    "id": "fal-ai/nano-banana/edit",
+    "gia": 0.0398,
+    "van_tay": "80e13862",
+    "phi_anh": 0
+   }
+  },
+  "MAI-Image-2.7": {
+   "t2i": {
+    "id": "microsoft/mai-image-2.7/text-to-image",
+    "gia": 0.0348,
+    "van_tay": "65bcefe6"
+   },
+   "edit": {
+    "id": "microsoft/mai-image-2.7/edit",
+    "gia": 0.043,
+    "van_tay": "0a5e5b7e",
+    "phi_anh": 0.0082
+   }
+  },
+  "MAI-Image-2.7-Flash": {
+   "t2i": {
+    "id": "microsoft/mai-image-2.7/flash/text-to-image",
+    "gia": 0.0102,
+    "van_tay": "cf760556"
+   },
+   "edit": {
+    "id": "microsoft/mai-image-2.7/flash/edit",
+    "gia": 0.0128,
+    "van_tay": "3f51e634",
+    "phi_anh": 0.0026
+   }
+  },
+  "FLUX 3.1 Image (Fast)": {
+   "t2i": {
+    "id": "blackforestlabs/flux-3.1/fast/text-to-image",
+    "gia": 0.015,
+    "van_tay": "34c5fa0b",
+    "bac": {
+     "1k": 0.015,
+     "2k": 0.04,
+     "4k": 0.11
+    },
+    "phi_anh": 0
+   },
+   "edit": {
+    "id": "blackforestlabs/flux-3.1/fast/edit-image",
+    "gia": 0.015,
+    "van_tay": "5c0aecec",
+    "bac": {
+     "1k": 0.015,
+     "2k": 0.04,
+     "4k": 0.11
+    },
+    "phi_anh": 0
+   }
+  },
+  "FLUX 3.1 Image (Quality)": {
+   "t2i": {
+    "id": "blackforestlabs/flux-3.1/text-to-image",
+    "gia": 0.03,
+    "van_tay": "5c775edf",
+    "bac": {
+     "1k": 0.03,
+     "2k": 0.06,
+     "4k": 0.28
+    },
+    "phi_anh": 0
+   },
+   "edit": {
+    "id": "blackforestlabs/flux-3.1/edit-image",
+    "gia": 0.03,
+    "van_tay": "03224844",
+    "bac": {
+     "1k": 0.03,
+     "2k": 0.06,
+     "4k": 0.28
+    },
+    "phi_anh": 0
+   }
+  },
+  "FLUX 3 Image": {
+   "t2i": {
+    "id": "blackforestlabs/flux-3/text-to-image",
+    "gia": 0.048,
+    "van_tay": "617f7a36",
+    "bac": {
+     "768": 0.041,
+     "1k": 0.048,
+     "1.5k": 0.07,
+     "2k": 0.1,
+     "4k": 0.607
+    },
+    "phi_anh": 0
+   },
+   "edit": {
+    "id": "blackforestlabs/flux-3/edit-image",
+    "gia": 0.048,
+    "van_tay": "ec1ea761",
+    "bac": {
+     "768": 0.041,
+     "1k": 0.048,
+     "1.5k": 0.07,
+     "2k": 0.1,
+     "4k": 0.607
+    },
+    "phi_anh": 0
+   }
+  },
+  "FLUX 3 Image Klein": {
+   "t2i": {
+    "id": "blackforestlabs/flux-3/klein/text-to-image",
+    "gia": 0.009,
+    "van_tay": "0fcd514a",
+    "bac": {
+     "768": 0.008,
+     "1k": 0.009,
+     "1.5k": 0.011,
+     "2k": 0.014,
+     "4k": 0.036
+    },
+    "phi_anh": 0
+   },
+   "edit": {
+    "id": "blackforestlabs/flux-3/klein/edit-image",
+    "gia": 0.009,
+    "van_tay": "b64ecb2f",
+    "bac": {
+     "768": 0.008,
+     "1k": 0.009,
+     "1.5k": 0.011,
+     "2k": 0.014,
+     "4k": 0.036
+    },
+    "phi_anh": 0
+   }
+  },
+  "Kling Image 4.0": {
+   "t2i": {
+    "id": "kling/v4/text-to-image",
+    "gia": 0.063,
+    "van_tay": "08bb717a",
+    "bac": {
+     "2k": 0.063,
+     "4k": 0.094,
+     "8k": 0.157
+    }
+   },
+   "edit": {
+    "id": "kling/v4/image-to-image",
+    "gia": 0.066,
+    "van_tay": "dee6e619",
+    "bac": {
+     "2k": 0.063,
+     "4k": 0.094,
+     "8k": 0.157
+    },
+    "phi_anh": 0.003
+   },
+   "muc": "2K"
+  },
+  "Grok Imagine Image 2.0": {
+   "t2i": {
+    "id": "xai/grok-imagine-image/v2.0/text-to-image",
+    "gia": 0.06,
+    "van_tay": "8b3a90ee"
+   },
+   "edit": {
+    "id": "xai/grok-imagine-image/v2.0/edit",
+    "gia": 0.07,
+    "van_tay": "d8eee7ec",
+    "phi_anh": 0.01
+   }
+  },
+  "grok-imagine-image": {
+   "t2i": {
+    "id": "xai/grok-imagine-image",
+    "gia": 0.02,
+    "van_tay": "0d16a6cb"
+   },
+   "edit": {
+    "id": "xai/grok-imagine-image/edit",
+    "gia": 0.022,
+    "van_tay": "6ffc2867"
+   }
+  },
+  "Seedream 5.5": {
+   "t2i": {
+    "id": "bytedance/seedream/v5.5/text-to-image",
+    "gia": 0.03,
+    "van_tay": "83b01055",
+    "bac": {
+     "1k": 0.03,
+     "1.5k": 0.03,
+     "2k": 0.0525,
+     "4k": 0.1185
+    }
+   },
+   "edit": {
+    "id": "bytedance/seedream/v5.5/edit",
+    "gia": 0.042,
+    "van_tay": "58527b2f",
+    "bac": {
+     "1k": 0.03,
+     "1.5k": 0.03,
+     "2k": 0.0525,
+     "4k": 0.1185
+    },
+    "phi_anh": 0.012
+   }
+  },
+  "Seedream 5.0 Pro": {
+   "t2i": {
+    "id": "bytedance/seedream/v5/pro/text-to-image",
+    "gia": 0.0675,
+    "van_tay": "58177b49",
+    "bac": {
+     "1k": 0.0675,
+     "1.5k": 0.0675,
+     "2k": 0.135
+    }
+   },
+   "edit": {
+    "id": "bytedance/seedream/v5/pro/edit",
+    "gia": 0.0675,
+    "van_tay": "d2be8df9",
+    "bac": {
+     "1k": 0.0675,
+     "1.5k": 0.0675,
+     "2k": 0.135
+    },
+    "phi_anh": 0.0045
+   }
+  },
+  "Seedream 5.0 Lite": {
+   "t2i": {
+    "id": "bytedance/seedream/v5/lite/text-to-image",
+    "gia": 0.035,
+    "van_tay": "672993ff"
+   },
+   "edit": {
+    "id": "bytedance/seedream/v5/lite/edit",
+    "gia": 0.035,
+    "van_tay": "672993ff",
+    "phi_anh": 0
+   }
+  },
+  "Seedream 4.5": {
+   "t2i": {
+    "id": "fal-ai/bytedance/seedream/v4.5/text-to-image",
+    "gia": 0.04,
+    "van_tay": "e3850274"
+   },
+   "edit": {
+    "id": "fal-ai/bytedance/seedream/v4.5/edit",
+    "gia": 0.04,
+    "van_tay": "e3850274",
+    "phi_anh": 0
+   }
+  },
+  "Muse Image": {
+   "t2i": {
+    "id": "meta/muse-image/text-to-image",
+    "gia": 0.01,
+    "van_tay": "04817efd"
+   },
+   "edit": {
+    "id": "meta/muse-image/edit",
+    "gia": 0.01,
+    "van_tay": "04817efd",
+    "phi_anh": 0
+   }
+  },
+  "H3-Image": {
+   "t2i": {
+    "id": "minimax/h3-image/text-to-image",
+    "gia": 0.022,
+    "van_tay": "6cf34aea"
+   },
+   "edit": {
+    "id": "minimax/h3-image/edit",
+    "gia": 0.027,
+    "van_tay": "dac98e3b"
+   }
+  },
+  "H3-Image Highspeed": {
+   "t2i": {
+    "id": "minimax/h3-image/highspeed/text-to-image",
+    "gia": 0.035,
+    "van_tay": "afa06dec"
+   },
+   "edit": {
+    "id": "minimax/h3-image/highspeed/edit",
+    "gia": 0.045,
+    "van_tay": "9482e183"
+   }
+  },
+  "Fibo 2.0": {
+   "t2i": {
+    "id": "bria/fibo-2/generate",
+    "gia": 0.04,
+    "van_tay": "ce5f95be"
+   },
+   "edit": {
+    "id": "bria/fibo-2/edit",
+    "gia": 0.04,
+    "van_tay": "01b9aa0a"
+   }
+  },
+  "Krea 2 Large": {
+   "t2i": {
+    "id": "krea/v2/large/text-to-image",
+    "gia": 0.06,
+    "van_tay": "51cf6f59"
+   }
+  },
+  "Krea 2 Medium": {
+   "t2i": {
+    "id": "krea/v2/medium/text-to-image",
+    "gia": 0.03,
+    "van_tay": "71c1346d"
+   }
+  },
+  "Krea 2 Medium Turbo": {
+   "t2i": {
+    "id": "krea/v2/medium/turbo/text-to-image",
+    "gia": 0.015,
+    "van_tay": "44b02cbd"
+   }
+  },
+  "Luma UNI 1 Max": {
+   "t2i": {
+    "id": "luma/agent/uni-1/v1/max",
+    "gia": 0.102,
+    "van_tay": "40222b59"
+   },
+   "edit": {
+    "id": "luma/agent/uni-1/v1/max/edit",
+    "gia": 0.105,
+    "van_tay": "7d63f423",
+    "phi_anh": 0.003
+   }
+  },
+  "Luma UNI 1": {
+   "t2i": {
+    "id": "luma/agent/uni-1/v1/text-to-image",
+    "gia": 0.042,
+    "van_tay": "ff8afb0c"
+   },
+   "edit": {
+    "id": "luma/agent/uni-1/v1/edit",
+    "gia": 0.045,
+    "van_tay": "76236b64",
+    "phi_anh": 0.003
+   }
+  },
+  "Recraft V4.1 Utility": {
+   "t2i": {
+    "id": "fal-ai/recraft/v4.1/utility/text-to-image",
+    "gia": 0.035,
+    "van_tay": "672993ff"
+   }
+  },
+  "Recraft V4.1 Utility Pro": {
+   "t2i": {
+    "id": "fal-ai/recraft/v4.1/utility/pro/text-to-image",
+    "gia": 0.21,
+    "van_tay": "05bc38e9"
+   }
+  },
+  "Recraft V4.1 Flash": {
+   "t2i": {
+    "id": "recraft/v4.1/flash/text-to-image",
+    "gia": 0.007,
+    "van_tay": "213ab002"
+   }
+  },
+  "Ideogram 4.0 (Quality)": {
+   "t2i": {
+    "id": "ideogram/v4",
+    "gia": 0.025,
+    "van_tay": "a6e2fa50"
+   }
+  },
+  "Ideogram 4.0": {
+   "t2i": {
+    "id": "ideogram/v4",
+    "gia": 0.015,
+    "van_tay": "a6e2fa50"
+   }
+  },
+  "Ideogram 4.0 Fast (Quality)": {
+   "t2i": {
+    "id": "ideogram/v4/fast",
+    "gia": 0.0175,
+    "van_tay": "a11110f7"
+   }
+  },
+  "Ideogram 4.0 Fast": {
+   "t2i": {
+    "id": "ideogram/v4/fast",
+    "gia": 0.0105,
+    "van_tay": "a11110f7"
+   }
+  },
+  "Ideogram 4.0 Instant": {
+   "t2i": {
+    "id": "ideogram/v4/instant",
+    "gia": 0.0075,
+    "van_tay": "f92cfc23"
+   }
+  },
+  "Ideogram 4.5 (High)": {
+   "t2i": {
+    "id": "ideogram/v4.5",
+    "gia": 0.1,
+    "van_tay": "7d0ec6df"
+   },
+   "edit": {
+    "id": "ideogram/v4.5/edit",
+    "gia": 0.22,
+    "van_tay": "503709cc"
+   }
+  },
+  "Ideogram 4.6 (High)": {
+   "t2i": {
+    "id": "ideogram/v4.6",
+    "gia": 0.1,
+    "van_tay": "fbf48588"
+   },
+   "edit": {
+    "id": "ideogram/v4.6/edit",
+    "gia": 0.22,
+    "van_tay": "980053fd"
+   }
+  },
+  "HiDream-O1-Image": {
+   "t2i": {
+    "id": "fal-ai/hidream-o1-image",
+    "gia": 0.01,
+    "van_tay": "04817efd"
+   }
+  },
+  "FLUX.2 [max]": {
+   "t2i": {
+    "id": "fal-ai/flux-2-max",
+    "gia": 0.07,
+    "van_tay": "7ab8c0d0"
+   },
+   "edit": {
+    "id": "fal-ai/flux-2-max/edit",
+    "gia": 0.1,
+    "van_tay": "6e55815a",
+    "phi_anh": 0.03
+   }
+  },
+  "FLUX.2 [flex]": {
+   "t2i": {
+    "id": "fal-ai/flux-2-flex",
+    "gia": 0.05,
+    "van_tay": "0870e6f0"
+   },
+   "edit": {
+    "id": "fal-ai/flux-2-flex/edit",
+    "gia": 0.1,
+    "van_tay": "8a88dd38",
+    "phi_anh": 0.05
+   }
+  },
+  "FLUX.2 [pro]": {
+   "t2i": {
+    "id": "fal-ai/flux-2-pro",
+    "gia": 0.03,
+    "van_tay": "9987b1ea"
+   },
+   "edit": {
+    "id": "fal-ai/flux-2-pro/edit",
+    "gia": 0.045,
+    "van_tay": "ba28d924",
+    "phi_anh": 0.015
+   }
+  },
+  "FLUX.2 [dev]": {
+   "t2i": {
+    "id": "fal-ai/flux-2",
+    "gia": 0.012,
+    "van_tay": "7b85be07"
+   },
+   "edit": {
+    "id": "fal-ai/flux-2/edit",
+    "gia": 0.024,
+    "van_tay": "c5a3a46a",
+    "phi_anh": 0.012
+   }
+  },
+  "FLUX.2 [dev] Turbo": {
+   "t2i": {
+    "id": "fal-ai/flux-2/turbo",
+    "gia": 0.008,
+    "van_tay": "e0d088d0"
+   },
+   "edit": {
+    "id": "fal-ai/flux-2/turbo/edit",
+    "gia": 0.016,
+    "van_tay": "ecb4105b",
+    "phi_anh": 0.008
+   }
+  },
+  "FLUX.2 [dev] Flash": {
+   "t2i": {
+    "id": "fal-ai/flux-2/flash",
+    "gia": 0.005,
+    "van_tay": "f4881cfc"
+   },
+   "edit": {
+    "id": "fal-ai/flux-2/flash/edit",
+    "gia": 0.01,
+    "van_tay": "f1c4ee68",
+    "phi_anh": 0.005
+   }
+  },
+  "FLUX.2 [klein] 9B": {
+   "t2i": {
+    "id": "fal-ai/flux-2/klein/9b",
+    "gia": 0.006,
+    "van_tay": "dd93b9af"
+   },
+   "edit": {
+    "id": "fal-ai/flux-2/klein/9b/edit",
+    "gia": 0.022,
+    "van_tay": "d06b9ec2",
+    "phi_anh": 0.011
+   }
+  },
+  "FLUX.2 [klein] 4B": {
+   "t2i": {
+    "id": "fal-ai/flux-2/klein/4b",
+    "gia": 0.005,
+    "van_tay": "f4881cfc"
+   },
+   "edit": {
+    "id": "fal-ai/flux-2/klein/4b/edit",
+    "gia": 0.01,
+    "van_tay": "04817efd"
+   }
+  },
+  "FLUX.1 [dev]": {
+   "t2i": {
+    "id": "fal-ai/flux/dev",
+    "gia": 0.025,
+    "van_tay": "22b994c4"
+   }
+  },
+  "FLUX.1 [schnell]": {
+   "t2i": {
+    "id": "fal-ai/flux/schnell",
+    "gia": 0.003,
+    "van_tay": "50a0f3f3"
+   }
+  },
+  "Wan 2.7": {
+   "t2i": {
+    "id": "fal-ai/wan/v2.7/text-to-image",
+    "gia": 0.03,
+    "van_tay": "0574a277"
+   },
+   "edit": {
+    "id": "fal-ai/wan/v2.7/edit",
+    "gia": 0.03,
+    "van_tay": "0574a277"
+   }
+  },
+  "Wan 2.7 Pro": {
+   "t2i": {
+    "id": "fal-ai/wan/v2.7/pro/text-to-image",
+    "gia": 0.075,
+    "van_tay": "8afae071"
+   },
+   "edit": {
+    "id": "fal-ai/wan/v2.7/pro/edit",
+    "gia": 0.075,
+    "van_tay": "8afae071"
+   }
+  },
+  "Wan2.6 Text to Image": {
+   "t2i": {
+    "id": "wan/v2.6/text-to-image",
+    "gia": 0.03,
+    "van_tay": "0574a277"
+   }
+  },
+  "Wan 2.6 Image": {
+   "edit": {
+    "id": "wan/v2.6/image-to-image",
+    "gia": 0.03,
+    "van_tay": "0574a277"
+   }
+  },
+  "Z-Image Turbo": {
+   "t2i": {
+    "id": "fal-ai/z-image/turbo",
+    "gia": 0.005,
+    "van_tay": "f4881cfc"
+   }
+  },
+  "Qwen Image": {
+   "t2i": {
+    "id": "fal-ai/qwen-image",
+    "gia": 0.02,
+    "van_tay": "0d16a6cb"
+   }
+  },
+  "Qwen-Image-3.0": {
+   "t2i": {
+    "id": "alibaba/qwen-image-3/text-to-image",
+    "gia": 0.04,
+    "van_tay": "5df019a0",
+    "bac": {
+     "1k": 0.04,
+     "2k": 0.075
+    }
+   },
+   "edit": {
+    "id": "alibaba/qwen-image-3/edit",
+    "gia": 0.04,
+    "van_tay": "5df019a0",
+    "bac": {
+     "1k": 0.04,
+     "2k": 0.075
+    }
+   }
+  },
+  "Krea 3 (Ultra)": {
+   "edit": {
+    "id": "krea/v3/edit",
+    "gia": 0.33,
+    "van_tay": "f0cdb674",
+    "them": "reasoning_level=ultra"
+   }
+  },
+  "Krea 3 (Fast)": {
+   "edit": {
+    "id": "krea/v3/edit",
+    "gia": 0.07,
+    "van_tay": "f0cdb674",
+    "them": "reasoning_level=high"
+   }
+  }
+ },
+ "video": {
+  "Muse Video 2 (720p)": {
+   "muc": "720p",
+   "t2v": {
+    "id": "meta/muse-video-2/text-to-video",
+    "gia": 0.08,
+    "van_tay": "ed23722a"
+   },
+   "i2v": {
+    "id": "meta/muse-video-2/image-to-video",
+    "gia": 0.08,
+    "van_tay": "ed23722a"
+   },
+   "bac": {
+    "720p": 0.08
+   },
+   "them": "chỉ 720p, tối đa 30 giây; banner fal ghi giảm 50% tới 01/01"
+  },
+  "PixVerse V7": {
+   "muc": "720p",
+   "t2v": {
+    "id": "pixverse/v7/text-to-video",
+    "gia": 0.07104,
+    "van_tay": "1d6fe874"
+   },
+   "i2v": {
+    "id": "pixverse/v7/image-to-video",
+    "gia": 0.07104,
+    "van_tay": "1d6fe874",
+    "them": "generate_audio_switch=true để có tiếng"
+   },
+   "bac": {
+    "480p": 0.03552,
+    "720p": 0.07104,
+    "1080p": 0.14208,
+    "2k": 0.2664
+   }
+  },
+  "HappyWan": {
+   "muc": "720p",
+   "t2v": {
+    "id": "alibaba/happy-wan/text-to-video",
+    "gia": 0.1,
+    "van_tay": "154ab6ad"
+   },
+   "i2v": {
+    "id": "alibaba/happy-wan/image-to-video",
+    "gia": 0.1,
+    "van_tay": "014e9775"
+   },
+   "bac": {
+    "480p": 0.05,
+    "720p": 0.1,
+    "1080p": 0.2
+   }
+  },
+  "Wan 3.0": {
+   "muc": "720p",
+   "t2v": {
+    "id": "alibaba/wan-3.0/text-to-video",
+    "gia": 0.1,
+    "van_tay": "583f3efb"
+   },
+   "i2v": {
+    "id": "alibaba/wan-3.0/image-to-video",
+    "gia": 0.1,
+    "van_tay": "583f3efb"
+   },
+   "bac": {
+    "480p": 0.05,
+    "720p": 0.1,
+    "1080p": 0.2
+   }
+  },
+  "MiniMax H3 (768p)": {
+   "muc": "768p",
+   "t2v": {
+    "id": "minimax/h3/text-to-video",
+    "gia": 0.06,
+    "van_tay": "c1d3961e"
+   },
+   "i2v": {
+    "id": "minimax/h3/image-to-video",
+    "gia": 0.06,
+    "van_tay": "c1d3961e"
+   },
+   "bac": {
+    "480p": 0.05,
+    "768p": 0.06,
+    "2k": 0.13,
+    "4k": 0.16
+   }
+  },
+  "MiniMax H3 Max": {
+   "muc": "768p",
+   "t2v": {
+    "id": "minimax/h3-max/text-to-video",
+    "gia": 0.08,
+    "van_tay": "951f4f50"
+   },
+   "i2v": {
+    "id": "minimax/h3-max/image-to-video",
+    "gia": 0.08,
+    "van_tay": "951f4f50"
+   },
+   "bac": {
+    "480p": 0.05,
+    "768p": 0.08,
+    "1080p": 0.16
+   }
+  },
+  "Dreamina Seedance 2.5": {
+   "muc": "720p",
+   "t2v": {
+    "id": "bytedance/seedance-2.5/us/text-to-video",
+    "gia": 0.473,
+    "van_tay": "aa441594"
+   },
+   "i2v": {
+    "id": "bytedance/seedance-2.5/image-to-video",
+    "gia": 0.473,
+    "van_tay": "aa441594"
+   },
+   "bac": {
+    "480p": 0.2205,
+    "720p": 0.473,
+    "1080p": 1.164,
+    "4k": 1.84
+   }
+  },
+  "Dreamina Seedance 2.0": {
+   "muc": "720p",
+   "t2v": {
+    "id": "bytedance/seedance-2.0/us/text-to-video",
+    "gia": 0.3024,
+    "van_tay": "50fead50"
+   },
+   "i2v": {
+    "id": "bytedance/seedance-2.0/us/image-to-video",
+    "gia": 0.3024,
+    "van_tay": "0ddaecf6"
+   },
+   "bac": {
+    "480p": 0.1406,
+    "720p": 0.3024,
+    "1080p": 0.7484,
+    "4k": 1.5552
+   }
+  },
+  "Dreamina Seedance 2.5 Flash (720p)": {
+   "muc": "720p",
+   "t2v": {
+    "id": "bytedance/seedance-2.5/flash/text-to-video",
+    "gia": 0.3024,
+    "van_tay": "33d35fe7"
+   },
+   "i2v": {
+    "id": "bytedance/seedance-2.5/flash/image-to-video",
+    "gia": 0.3024,
+    "van_tay": "33d35fe7"
+   },
+   "bac": {
+    "480p": 0.1345,
+    "720p": 0.3024
+   }
+  },
+  "FLUX 3 Max": {
+   "muc": "720p",
+   "t2v": {
+    "id": "blackforestlabs/flux-3-max/text-to-video",
+    "gia": 0.17,
+    "van_tay": "a5bb6f0e"
+   },
+   "i2v": {
+    "id": "blackforestlabs/flux-3-max/image-to-video",
+    "gia": 0.17,
+    "van_tay": "a5bb6f0e"
+   },
+   "bac": {
+    "720p": 0.17,
+    "1080p": 0.29,
+    "2k": 0.4,
+    "4k": 0.8
+   }
+  },
+  "FLUX 3": {
+   "muc": "720p",
+   "t2v": {
+    "id": "blackforestlabs/flux-3/text-to-video",
+    "gia": 0.17,
+    "van_tay": "b6b3fba6"
+   },
+   "i2v": {
+    "id": "blackforestlabs/flux-3/image-to-video",
+    "gia": 0.17,
+    "van_tay": "b6b3fba6"
+   },
+   "bac": {
+    "720p": 0.17,
+    "1080p": 0.29,
+    "2k": 0.32,
+    "1440p": 0.32,
+    "4k": 0.47,
+    "2160p": 0.47
+   }
+  },
+  "FLUX 3.1 (Quality)": {
+   "muc": "720p",
+   "t2v": {
+    "id": "blackforestlabs/flux-3.1/text-to-video",
+    "gia": 0.12,
+    "van_tay": "e7ab4dac"
+   },
+   "i2v": {
+    "id": "blackforestlabs/flux-3.1/image-to-video",
+    "gia": 0.12,
+    "van_tay": "e7ab4dac"
+   },
+   "bac": {
+    "720p": 0.12,
+    "1080p": 0.22,
+    "1440p": 0.28,
+    "4k": 0.41
+   }
+  },
+  "MAGI-2": {
+   "muc": "1080p",
+   "t2v": {
+    "id": "sand-ai/magi-2/text-to-video",
+    "gia": 0.1,
+    "van_tay": "5d2f24c9"
+   },
+   "i2v": {
+    "id": "sand-ai/magi-2/image-to-video",
+    "gia": 0.1,
+    "van_tay": "5d2f24c9"
+   },
+   "bac": {
+    "1080p": 0.1
+   }
+  },
+  "Gemini Omni Flash 1.2": {
+   "muc": "720p",
+   "t2v": {
+    "id": "google/gemini-omni-flash/v1.2/text-to-video",
+    "gia": 0.0819,
+    "van_tay": "ef0eb95c"
+   },
+   "i2v": {
+    "id": "google/gemini-omni-flash/v1.2/image-to-video",
+    "gia": 0.0819,
+    "van_tay": "423a2208"
+   },
+   "bac": {
+    "360p": 0.0273,
+    "720p": 0.0819,
+    "1080p": 0.1229,
+    "4k": 0.2457
+   }
+  },
+  "Gemini Omni Flash 1.1": {
+   "muc": "720p",
+   "t2v": {
+    "id": "google/gemini-omni-flash/v1.1/text-to-video",
+    "gia": 0.1,
+    "van_tay": "b541b9e9"
+   },
+   "i2v": {
+    "id": "google/gemini-omni-flash/v1.1/image-to-video",
+    "gia": 0.1,
+    "van_tay": "b541b9e9"
+   },
+   "bac": {
+    "360p": 0.03,
+    "720p": 0.1,
+    "1080p": 0.15,
+    "4k": 0.3
+   }
+  },
+  "HeyGen Video 1": {
+   "muc": "768p",
+   "t2v": {
+    "id": "heygen/heygen-video/text-to-video",
+    "gia": 0.035,
+    "van_tay": "45d140ad"
+   },
+   "i2v": {
+    "id": "heygen/heygen-video/image-to-video",
+    "gia": 0.035,
+    "van_tay": "45d140ad"
+   },
+   "bac": {
+    "480p": 0.02,
+    "768p": 0.035,
+    "1080p": 0.075,
+    "2k": 0.075
+   }
+  },
+  "Kling 4.0": {
+   "muc": "720p",
+   "t2v": {
+    "id": "kling/v4/text-to-video",
+    "gia": 0.157,
+    "van_tay": "9762b118"
+   },
+   "i2v": {
+    "id": "kling/v4/image-to-video",
+    "gia": 0.157,
+    "van_tay": "9762b118"
+   },
+   "bac": {
+    "720p": 0.157,
+    "1080p": 0.235,
+    "4k": 0.549
+   }
+  },
+  "Grok Imagine Video 1.5": {
+   "muc": "720p",
+   "t2v": {
+    "id": "xai/grok-imagine-video/v1.5/text-to-video",
+    "gia": 0.14,
+    "van_tay": "0f5602e9"
+   },
+   "i2v": {
+    "id": "xai/grok-imagine-video/v1.5/image-to-video",
+    "gia": 0.14,
+    "van_tay": "8b0dde10",
+    "phi_anh": 0.01
+   },
+   "bac": {
+    "480p": 0.08,
+    "720p": 0.14,
+    "1080p": 0.25
+   }
+  },
+  "Grok Imagine Video 1.5 Lite": {
+   "muc": "720p",
+   "t2v": {
+    "id": "xai/grok-imagine-video/v1.5/lite/text-to-video",
+    "gia": 0.03,
+    "van_tay": "6c836c87"
+   },
+   "i2v": {
+    "id": "xai/grok-imagine-video/v1.5/lite/image-to-video",
+    "gia": 0.03,
+    "van_tay": "6c946a8b",
+    "phi_anh": 0.01
+   },
+   "bac": {
+    "480p": 0.02,
+    "720p": 0.03,
+    "1080p": 0.14
+   }
+  },
+  "HappyHorse-1.1": {
+   "muc": "720p",
+   "t2v": {
+    "id": "alibaba/happy-horse/v1.1/text-to-video",
+    "gia": 0.14,
+    "van_tay": "80c67094"
+   },
+   "i2v": {
+    "id": "alibaba/happy-horse/v1.1/image-to-video",
+    "gia": 0.14,
+    "van_tay": "80c67094"
+   },
+   "bac": {
+    "720p": 0.14,
+    "1080p": 0.18
+   }
+  },
+  "HappyHorse-1.0": {
+   "muc": "720p",
+   "t2v": {
+    "id": "alibaba/happy-horse/text-to-video",
+    "gia": 0.14,
+    "van_tay": "57758c14"
+   },
+   "i2v": {
+    "id": "alibaba/happy-horse/image-to-video",
+    "gia": 0.14,
+    "van_tay": "57758c14"
+   },
+   "bac": {
+    "720p": 0.14,
+    "1080p": 0.28
+   }
+  },
+  "PixVerse V6 Max": {
+   "muc": "720p",
+   "t2v": {
+    "id": "pixverse/v6/max/text-to-video",
+    "gia": 0.135,
+    "van_tay": "cf42e8a2"
+   },
+   "i2v": {
+    "id": "pixverse/v6/max/image-to-video",
+    "gia": 0.135,
+    "van_tay": "cf42e8a2"
+   },
+   "bac": {
+    "360p": 0.081,
+    "540p": 0.099,
+    "720p": 0.135,
+    "1080p": 0.252
+   }
+  },
+  "PixVerse V6": {
+   "muc": "720p",
+   "t2v": {
+    "id": "fal-ai/pixverse/v6/text-to-video",
+    "gia": 0.06,
+    "van_tay": "ae699c28"
+   },
+   "i2v": {
+    "id": "fal-ai/pixverse/v6/image-to-video",
+    "gia": 0.06,
+    "van_tay": "ae699c28"
+   },
+   "bac": {
+    "360p": 0.035,
+    "540p": 0.045,
+    "720p": 0.06,
+    "1080p": 0.115
+   }
+  },
+  "Wan2.7-260612": {
+   "muc": "720p",
+   "t2v": {
+    "id": "fal-ai/wan/v2.7/text-to-video",
+    "gia": 0.1,
+    "van_tay": "4ce347c3"
+   },
+   "bac": {
+    "720p": 0.1,
+    "1080p": 0.15
+   }
+  },
+  "Kling 3.0 Omni 1080p (Pro)": {
+   "muc": "1080p",
+   "t2v": {
+    "id": "fal-ai/kling-video/o3/pro/text-to-video",
+    "gia": 0.14,
+    "van_tay": "ed01651f"
+   },
+   "i2v": {
+    "id": "fal-ai/kling-video/o3/pro/image-to-video",
+    "gia": 0.14,
+    "van_tay": "ed01651f"
+   }
+  },
+  "Kling 3.0 1080p (Pro)": {
+   "muc": "1080p",
+   "t2v": {
+    "id": "fal-ai/kling-video/v3/pro/text-to-video",
+    "gia": 0.168,
+    "van_tay": "0c4cf70f"
+   },
+   "i2v": {
+    "id": "fal-ai/kling-video/v3/pro/image-to-video",
+    "gia": 0.168,
+    "van_tay": "0c4cf70f"
+   }
+  },
+  "Veo 3.1": {
+   "muc": "720p",
+   "t2v": {
+    "id": "fal-ai/veo3.1",
+    "gia": 0.4,
+    "van_tay": "26484fe5"
+   },
+   "i2v": {
+    "id": "fal-ai/veo3.1/image-to-video",
+    "gia": 0.4,
+    "van_tay": "26484fe5"
+   },
+   "bac": {
+    "720p": 0.4,
+    "1080p": 0.4,
+    "4k": 0.6
+   }
+  },
+  "Veo 3.1 Fast": {
+   "muc": "720p",
+   "t2v": {
+    "id": "fal-ai/veo3.1/fast",
+    "gia": 0.15,
+    "van_tay": "78ba1681"
+   },
+   "i2v": {
+    "id": "fal-ai/veo3.1/fast/image-to-video",
+    "gia": 0.15,
+    "van_tay": "78ba1681"
+   },
+   "bac": {
+    "720p": 0.15,
+    "1080p": 0.15,
+    "4k": 0.35
+   }
+  },
+  "Veo 3.1 Lite": {
+   "muc": "720p",
+   "t2v": {
+    "id": "fal-ai/veo3.1/lite",
+    "gia": 0.05,
+    "van_tay": "c48da1cb"
+   },
+   "i2v": {
+    "id": "fal-ai/veo3.1/lite/image-to-video",
+    "gia": 0.05,
+    "van_tay": "c48da1cb"
+   },
+   "bac": {
+    "720p": 0.05,
+    "1080p": 0.08
+   }
+  },
+  "LTX-2.5 Fast": {
+   "muc": "720p",
+   "t2v": {
+    "id": "lightricks/ltx-2.5/text-to-video/fast",
+    "gia": 0.09,
+    "van_tay": "0f14e2ca"
+   },
+   "i2v": {
+    "id": "lightricks/ltx-2.5/image-to-video/fast",
+    "gia": 0.09,
+    "van_tay": "0f14e2ca"
+   },
+   "bac": {
+    "720p": 0.09,
+    "1080p": 0.13,
+    "1440p": 0.19,
+    "4k": 0.3,
+    "2160p": 0.3
+   }
+  },
+  "LTX-2.5 Pro": {
+   "muc": "720p",
+   "t2v": {
+    "id": "lightricks/ltx-2.5/text-to-video/pro",
+    "gia": 0.12,
+    "van_tay": "99e055b4"
+   },
+   "i2v": {
+    "id": "lightricks/ltx-2.5/image-to-video/pro",
+    "gia": 0.12,
+    "van_tay": "99e055b4"
+   },
+   "bac": {
+    "720p": 0.12,
+    "1080p": 0.17
+   }
+  },
+  "LTX-2.3 Pro": {
+   "muc": "1080p",
+   "t2v": {
+    "id": "fal-ai/ltx-2.3/text-to-video",
+    "gia": 0.08,
+    "van_tay": "e235104a"
+   },
+   "i2v": {
+    "id": "fal-ai/ltx-2.3/image-to-video",
+    "gia": 0.08,
+    "van_tay": "e235104a"
+   },
+   "bac": {
+    "1080p": 0.08,
+    "1440p": 0.16,
+    "2160p": 0.32
+   }
+  },
+  "LTX-2.3 Fast": {
+   "muc": "1080p",
+   "t2v": {
+    "id": "fal-ai/ltx-2.3/text-to-video/fast",
+    "gia": 0.06,
+    "van_tay": "073d8007"
+   },
+   "i2v": {
+    "id": "fal-ai/ltx-2.3/image-to-video/fast",
+    "gia": 0.06,
+    "van_tay": "073d8007"
+   },
+   "bac": {
+    "1080p": 0.06,
+    "1440p": 0.12,
+    "2160p": 0.24
+   }
+  },
+  "Vidu Q3 Pro": {
+   "muc": "720p",
+   "t2v": {
+    "id": "fal-ai/vidu/q3/text-to-video",
+    "gia": 0.154,
+    "van_tay": "02bc2585"
+   },
+   "i2v": {
+    "id": "fal-ai/vidu/q3/image-to-video",
+    "gia": 0.154,
+    "van_tay": "02bc2585"
+   },
+   "bac": {
+    "360p": 0.07,
+    "540p": 0.07,
+    "720p": 0.154,
+    "1080p": 0.154
+   }
+  },
+  "Vidu Q3 Turbo": {
+   "muc": "720p",
+   "t2v": {
+    "id": "fal-ai/vidu/q3/text-to-video/turbo",
+    "gia": 0.077,
+    "van_tay": "296953da"
+   },
+   "i2v": {
+    "id": "fal-ai/vidu/q3/image-to-video/turbo",
+    "gia": 0.077,
+    "van_tay": "296953da"
+   },
+   "bac": {
+    "360p": 0.035,
+    "540p": 0.035,
+    "720p": 0.077,
+    "1080p": 0.077
+   }
+  },
+  "Vidu Q4 Preview": {
+   "muc": "720p",
+   "i2v": {
+    "id": "fal-ai/vidu/q4/image-to-video",
+    "gia": 0.095,
+    "van_tay": "96478f8f"
+   },
+   "bac": {
+    "540p": 0.045,
+    "720p": 0.095,
+    "1080p": 0.12,
+    "2k": 0.19,
+    "4k": 0.39
+   }
+  }
+ }
+}
